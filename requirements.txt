@@ -1,0 +1,12 @@
+# Bengal Warriors Backend — Python dependencies
+# Pinned to exact versions for reproducible builds.
+# Minimum supported Python: 3.12
+# Run: pip install -r requirements.txt
+
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+supabase==2.31.0
+pydantic==2.12.5
+pydantic-settings==2.15.0
+python-dotenv==1.0.1
+PyJWT==2.13.0
